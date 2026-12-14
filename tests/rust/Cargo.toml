@@ -1,0 +1,12 @@
+[package]
+name = "firmware-contract-tests"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+proptest = { version = "=1.4.0", default-features = false, features = ["std"] }
+
+[profile.test]
+overflow-checks = true
